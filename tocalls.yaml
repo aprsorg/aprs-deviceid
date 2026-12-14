@@ -857,6 +857,20 @@ tocalls:
    os: ios
    contact: troylink@gmail.com
 
+ - tocall: APFER1
+   vendor: FerriteFW
+   model: Ferrite (RT-950 Pro)
+   class: ht
+   os: embedded
+   contact: https://ferritefw.dev
+
+ - tocall: APFER8
+   vendor: FerriteFW
+   model: Ferrite (RM-08)
+   class: rig
+   os: embedded
+   contact: https://ferritefw.dev
+
  - tocall: APFG??
    vendor: KP4DJT
    model: Flood Gage
